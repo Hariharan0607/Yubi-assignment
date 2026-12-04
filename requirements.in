@@ -1,0 +1,8 @@
+fastapi
+pydantic>=2
+httpx
+uvicorn
+numpy
+pytest
+pytest-cov
+hypothesis

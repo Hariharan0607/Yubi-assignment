@@ -1,0 +1,54 @@
+{
+  "cpu_count": 8,
+  "single_call": {
+    "p50_ms": 7.389000034891069,
+    "p95_ms": 47.40209999727085,
+    "p99_ms": 54.81220001820475,
+    "throughput_per_s": 79.42437659644457
+  },
+  "vectorized": {
+    "10": {
+      "p50_ms": 0.1849000109359622,
+      "p95_ms": 0.27820002287626266,
+      "p99_ms": 0.27820002287626266,
+      "throughput_bonds_per_s": 54083.28506515543,
+      "peak_mem_mb": 0.022232
+    },
+    "100": {
+      "p50_ms": 1.5802999841980636,
+      "p95_ms": 1.7176999826915562,
+      "p99_ms": 1.7176999826915562,
+      "throughput_bonds_per_s": 63279.1248496695,
+      "peak_mem_mb": 1.41436
+    },
+    "1000": {
+      "p50_ms": 30.051100009586662,
+      "p95_ms": 41.93340003257617,
+      "p99_ms": 41.93340003257617,
+      "throughput_bonds_per_s": 33276.65209196961,
+      "peak_mem_mb": 14.458096
+    }
+  },
+  "pool": {
+    "1": {
+      "bonds": 200,
+      "wall_s": 2.912710500007961,
+      "throughput_per_s": 68.66456518746142,
+      "cpu_utilization_pct": null,
+      "deterministic_vs_1_worker": true
+    },
+    "4": {
+      "bonds": 200,
+      "wall_s": 1.6668886999832466,
+      "throughput_per_s": 119.98401573063045,
+      "cpu_utilization_pct": null,
+      "deterministic_vs_1_worker": true
+    }
+  },
+  "cache": {
+    "curve_df_hit_rate": 0.5024026742809388,
+    "hits": 7214,
+    "misses": 7145
+  },
+  "peak_rss_mb": null
+}

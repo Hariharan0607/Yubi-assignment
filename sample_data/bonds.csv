@@ -1,0 +1,5 @@
+bond_id,bond_type,face_value,coupon_rate,currency,issue_date,maturity_date,coupon_frequency,portfolio
+UST-5Y,fixed,1000,0.0425,USD,2024-06-15,2029-06-15,2,CORE
+UST-10Y,fixed,1000,0.0450,USD,2024-06-15,2034-06-15,2,CORE
+CORP-A,fixed,1000,0.0600,USD,2023-09-30,2033-09-30,4,CREDIT
+ZERO-7Y,zero,1000,0,USD,2024-01-31,2031-01-31,2,CORE
