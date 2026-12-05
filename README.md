@@ -40,7 +40,7 @@ Other commands: `make test` (pytest + coverage in the container) · `make api` (
 `/bonds` (CRUD, search, `/bonds/import`) · `/pricing` (yield or clean price in) · `/yieldcurve` · `/risk` (KRD) · `/scenario` · `/portfolio` · `/demand` · `/benchmark`.
 
 ## Benchmarks
-Environment: Windows laptop, 8 logical cores (CPU: [CPU model], RAM: [RAM]), Python 3.12.10, 40-digit Decimal. Data: seeded synthetic bonds (`make_bonds`, seed 42): 3–30y maturities, annual/semi/quarterly/monthly coupons, one shared curve. Single run, laptop on its normal power plan, so absolute numbers vary ±30 % between runs; ratios are stable.
+Environment: Windows laptop, 8 logical cores (CPU: AMD Ryzen 3 5300U, 4 cores / 8 threads, RAM: 8.0 GB), Python 3.12.10, 40-digit Decimal. Data: seeded synthetic bonds (`make_bonds`, seed 42): 3–30y maturities, annual/semi/quarterly/monthly coupons, one shared curve. Single run, laptop on its normal power plan, so absolute numbers vary ±30 % between runs; ratios are stable.
 
 | Path | Size | p50 | p95 | p99 | Throughput |
 |---|---|---|---|---|---|
